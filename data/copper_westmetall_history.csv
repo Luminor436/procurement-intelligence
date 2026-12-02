@@ -231,3 +231,4 @@ date,cash_usd_t,three_month_usd_t,lme_stocks_t,source,url
 2026-11-26,11965.0,11960.0,337925.0,Westmetall,https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash
 2026-11-27,12311.5,12330.0,338325.0,Westmetall,https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash
 2026-11-30,12177.0,12173.0,346175.0,Westmetall,https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash
+2026-12-01,12292.0,12310.0,352275.0,Westmetall,https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash
