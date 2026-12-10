@@ -1,17 +1,17 @@
 {
-  "checked_at": "2026-12-09T03:49:36.105463+01:00",
+  "checked_at": "2026-12-10T08:01:52.709990+01:00",
   "ft": {
-    "date": "2026-12-07",
-    "cash_usd_t": 12076.0,
-    "cash_eur_t_lme_fx": 11115.0,
+    "date": "2026-12-09",
+    "cash_usd_t": 12195.0,
+    "cash_eur_t_lme_fx": 11207.0,
     "source": "FT Mercati",
     "url": "https://www.ftmercati.com/en/quotazioni.html"
   },
   "westmetall": {
-    "date": "2026-12-08",
-    "cash_usd_t": 12095.5,
-    "three_month_usd_t": 12160.0,
-    "lme_stocks_t": 338925.0,
+    "date": "2026-12-09",
+    "cash_usd_t": 12195.0,
+    "three_month_usd_t": 12265.0,
+    "lme_stocks_t": 336525.0,
     "source": "Westmetall",
     "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash"
   },
@@ -19,10 +19,10 @@
   "errors": [],
   "warning": "Sources may have usage or redistribution restrictions; confirm before public publication.",
   "comparison": {
-    "date": "2026-12-07",
-    "difference_usd_t": 0.5,
-    "difference_pct": 0.004
+    "date": "2026-12-09",
+    "difference_usd_t": 0.0,
+    "difference_pct": 0.0
   },
-  "latest_market_date": "2026-12-08",
+  "latest_market_date": "2026-12-09",
   "calendar_age_days": 1
 }
