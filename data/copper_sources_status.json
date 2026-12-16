@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T09:06:46.680348+01:00",
+  "checked_at": "2026-12-17T00:28:36.509687+01:00",
   "ft": {
     "date": "2026-12-15",
     "cash_usd_t": 11511.0,
@@ -24,5 +24,5 @@
     "difference_pct": 0.004
   },
   "latest_market_date": "2026-12-15",
-  "calendar_age_days": 1
+  "calendar_age_days": 2
 }
