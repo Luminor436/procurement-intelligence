@@ -1,12 +1,12 @@
 {
   "status": "stale",
-  "checked_at_utc": "2026-12-16T16:39:00.365363+00:00",
+  "checked_at_utc": "2026-12-17T12:16:39.497753+00:00",
   "ports": {
     "Tianjin": {
       "status": "stale",
       "count": 1,
       "latest_date": "2026-11-10",
-      "age_days": 36,
+      "age_days": 37,
       "latest_quote": {
         "date": "2026-11-10",
         "usd": 4394.0,
@@ -20,7 +20,7 @@
       "status": "stale",
       "count": 1,
       "latest_date": "2026-09-28",
-      "age_days": 79,
+      "age_days": 80,
       "latest_quote": {
         "date": "2026-09-28",
         "usd": 4270.0,
@@ -34,7 +34,7 @@
       "status": "stale",
       "count": 1,
       "latest_date": "2026-11-10",
-      "age_days": 36,
+      "age_days": 37,
       "latest_quote": {
         "date": "2026-11-10",
         "usd": 4477.0,
