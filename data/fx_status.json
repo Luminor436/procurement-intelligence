@@ -1,7 +1,7 @@
 {
   "status": "ok",
-  "updated_at_utc": "2026-12-18T21:12:29.290361+00:00",
-  "latest_date": "2026-12-18",
-  "rows": 248,
+  "updated_at_utc": "2026-12-21T23:38:07.396639+00:00",
+  "latest_date": "2026-12-21",
+  "rows": 249,
   "source": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?startPeriod=2026-01-01&format=csvdata"
 }
