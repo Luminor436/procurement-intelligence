@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-24T23:04:35.046437+01:00",
+  "checked_at": "2026-12-25T23:00:20.804676+01:00",
   "ft": {
-    "date": "2026-12-23",
-    "cash_usd_t": 11843.0,
-    "cash_eur_t_lme_fx": 11092.0,
+    "date": "2026-12-24",
+    "cash_usd_t": 11946.0,
+    "cash_eur_t_lme_fx": 11172.0,
     "source": "FT Mercati",
     "url": "https://www.ftmercati.com/en/quotazioni.html"
   },
@@ -15,14 +15,9 @@
     "source": "Westmetall",
     "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash"
   },
-  "result": "verified",
+  "result": "unverified_date_mismatch",
   "errors": [],
   "warning": "Sources may have usage or redistribution restrictions; confirm before public publication.",
-  "comparison": {
-    "date": "2026-12-23",
-    "difference_usd_t": 0.0,
-    "difference_pct": 0.0
-  },
-  "latest_market_date": "2026-12-23",
+  "latest_market_date": "2026-12-24",
   "calendar_age_days": 1
 }
