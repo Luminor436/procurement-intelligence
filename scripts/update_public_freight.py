@@ -29,9 +29,12 @@ def parse(html,port,code,today):
     start,end=map(dt.date.fromisoformat,m.groups())
     if not start<=today<=end or (today-start).days>30: raise ValueError("invalid or stale source dates")
     block=t[m.end():m.end()+650]
-    q=re.search(r"\b40HQ\s+\$([\d,]+(?:\.\d{1,2})?)\s+per container\b",block,re.I)
-    if not q: raise ValueError("explicit 40HQ USD price missing")
-    price=float(q[1].replace(",",""))
+    card=re.search(r"\b40HQ\s+\$\s*([\d,]+(?:\.\d{1,2})?)\b",block,re.I)
+    faq=re.search(r"\b40HQ\s+from\s+\$\s*([\d,]+(?:\.\d{1,2})?)\b",t,re.I)
+    prices=[float(q[1].replace(",","")) for q in (card,faq) if q]
+    if not prices: raise ValueError("explicit 40HQ USD price missing; header="+block[:220])
+    if len(set(prices))>1: raise ValueError("40HQ header and FAQ disagree")
+    price=prices[0]
     if not 100<=price<=50000: raise ValueError("implausible price")
     days=re.search(r"Fastest\s+(\d{1,3})\s+days",block,re.I)
     return dict(origin=port,destination="Genova",container_type="40HQ",carrier="RateSeek (minimo indicativo)",usd_per_container=str(price),valid_from=str(start),valid_to=str(end),transit_days=days[1] if days else "",category="PUBLIC_INDICATIVE",source_url=BASE+"/en/fcl/"+code+"-itgoa",notes="Minimo pubblico port-to-port; non offerta confermata; transit time minimo della tratta, non necessariamente associato alla tariffa.")
