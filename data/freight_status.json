@@ -1,48 +1,58 @@
 {
   "status": "stale",
-  "checked_at_utc": "2026-12-28T15:27:12.827717+00:00",
+  "checked_at_utc": "2026-12-29T08:15:11.899915+00:00",
   "ports": {
     "Tianjin": {
       "status": "stale",
       "count": 1,
       "latest_date": "2026-11-10",
-      "age_days": 48,
+      "age_days": 49,
       "latest_quote": {
         "date": "2026-11-10",
         "usd": 4394.0,
         "carrier": "Hapag-Lloyd",
         "category": "PUBLIC_INDICATIVE",
         "source": "https://www.rateseek.cn/en/fcl/cntjn-itgoa",
-        "file": "public_freight_rates.csv"
+        "file": "public_freight_rates.csv",
+        "valid_to": "2026-11-24"
       }
     },
     "Shenzhen": {
       "status": "stale",
       "count": 1,
       "latest_date": "2026-09-28",
-      "age_days": 91,
+      "age_days": 92,
       "latest_quote": {
         "date": "2026-09-28",
         "usd": 4270.0,
         "carrier": "Yang Ming",
         "category": "PUBLIC_INDICATIVE",
         "source": "https://en.ufsoo.com/fcl/shenzhen-to-genova-yml-1178109-7683.html",
-        "file": "public_freight_rates.csv"
+        "file": "public_freight_rates.csv",
+        "valid_to": "2026-11-24"
       }
     },
     "Ningbo": {
       "status": "stale",
       "count": 1,
       "latest_date": "2026-11-10",
-      "age_days": 48,
+      "age_days": 49,
       "latest_quote": {
         "date": "2026-11-10",
         "usd": 4477.0,
         "carrier": "Evergreen",
         "category": "PUBLIC_INDICATIVE",
         "source": "https://www.rateseek.cn/en/fcl/cnnbo-itgoa",
-        "file": "public_freight_rates.csv"
+        "file": "public_freight_rates.csv",
+        "valid_to": "2026-12-08"
       }
+    },
+    "Shanghai": {
+      "status": "no_quotes",
+      "count": 0,
+      "latest_date": null,
+      "age_days": null,
+      "latest_quote": null
     }
   },
   "warning": "Controllare le quotazioni mancanti o obsolete"
