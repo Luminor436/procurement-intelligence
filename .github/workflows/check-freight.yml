@@ -3,6 +3,9 @@ name: Controlla aggiornamento offerte noli
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/update_public_freight.py', 'scripts/check_freight.py', '.github/workflows/check-freight.yml']
   schedule:
     - cron: '0 7 * * 1-5'
       timezone: 'Europe/Rome'
@@ -51,6 +54,9 @@ jobs:
                           break
           PY
 
+      - name: Recupera minimi pubblici 40HQ
+        run: python scripts/update_public_freight.py
+
       - name: Controlla quotazioni per porto
         run: python scripts/check_freight.py
 
@@ -58,7 +64,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/freight_status.json
+          git add data/freight_status.json data/public_freight_rates.csv data/freight_collection_status.json
           if ! git diff --cached --quiet; then
             git commit -m "Aggiorna stato noli per porto"
             git pull --rebase origin main

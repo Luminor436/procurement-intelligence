@@ -7,7 +7,7 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-PORTS = ("Tianjin", "Shenzhen", "Ningbo")
+PORTS = ("Tianjin", "Shenzhen", "Ningbo", "Shanghai")
 TODAY = dt.datetime.now(dt.timezone.utc).date()
 quotes = {port: [] for port in PORTS}
 
@@ -29,7 +29,7 @@ for filename, date_col, port_col, price_col in sources:
                 date = dt.date.fromisoformat(row[date_col].strip())
                 price = float(row[price_col])
 
-                if port not in PORTS or price <= 0 or date > TODAY:
+                if port not in PORTS or not (0 < price < 100000) or date > TODAY:
                     continue
 
                 if filename == "public_freight_rates.csv":
@@ -38,6 +38,8 @@ for filename, date_col, port_col, price_col in sources:
                     if row.get("container_type", "").upper() not in ("40HQ", "40HC", "40H"):
                         continue
 
+                if filename == "freight_quotes.csv" and row.get("container", "").upper() not in ("40HQ", "40HC", "40H"):
+                    continue
                 category = row.get("category", "").upper()
                 carrier = row.get("carrier", "")
                 source = row.get("source_url", row.get("source", ""))
@@ -49,6 +51,7 @@ for filename, date_col, port_col, price_col in sources:
                     "category": category or "UNCLASSIFIED",
                     "source": source,
                     "file": filename,
+                    "valid_to": row.get("valid_to") or row.get("valid_until") or None,
                 })
             except (KeyError, ValueError, TypeError, AttributeError):
                 continue
@@ -61,7 +64,7 @@ for port in PORTS:
 
     if latest is None:
         status = "no_quotes"
-    elif age > 30:
+    elif age > 30 or (latest.get("valid_to") and latest["valid_to"] < TODAY.isoformat()):
         status = "stale"
     else:
         status = "ok"

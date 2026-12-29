@@ -1,0 +1,702 @@
+[
+  {
+    "date": "2026-11-07",
+    "origin": "Trascrizione dei centrali originali dai report ChatGPT del 7–16 novembre 2026; non ricalcolati. Base naive: ultima rilevazione riportata nel rispettivo report. Non è il testo completo.",
+    "forecasts": [
+      {
+        "horizon": "1 settimana",
+        "target": "2026-11-14",
+        "fx": {
+          "central": 1.12,
+          "benchmark": 1.1165
+        },
+        "cash": {
+          "central": 13850,
+          "benchmark": 13955
+        },
+        "eur": {
+          "central": 12366.071428571428,
+          "benchmark": 12459.821428571428
+        }
+      },
+      {
+        "horizon": "1 mese",
+        "target": "2026-12-07",
+        "fx": {
+          "central": 1.12,
+          "benchmark": 1.1165
+        },
+        "cash": {
+          "central": 13700,
+          "benchmark": 13955
+        },
+        "eur": {
+          "central": 12232.142857142857,
+          "benchmark": 12459.821428571428
+        }
+      },
+      {
+        "horizon": "3 mesi",
+        "target": "2027-02-07",
+        "fx": {
+          "central": 1.13,
+          "benchmark": 1.1165
+        },
+        "cash": {
+          "central": 13900,
+          "benchmark": 13955
+        },
+        "eur": {
+          "central": 12300.884955752214,
+          "benchmark": 12349.557522123894
+        }
+      },
+      {
+        "horizon": "6 mesi",
+        "target": "2027-05-07",
+        "fx": {
+          "central": 1.14,
+          "benchmark": 1.1165
+        },
+        "cash": {
+          "central": 14100,
+          "benchmark": 13955
+        },
+        "eur": {
+          "central": 12368.42105263158,
+          "benchmark": 12241.228070175439
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-11-08",
+    "origin": "Trascrizione dei centrali originali dai report ChatGPT del 7–16 novembre 2026; non ricalcolati. Base naive: ultima rilevazione riportata nel rispettivo report. Non è il testo completo.",
+    "forecasts": [
+      {
+        "horizon": "1 settimana",
+        "target": "2026-11-15",
+        "fx": {
+          "central": 1.12,
+          "benchmark": 1.1165
+        },
+        "cash": {
+          "central": 13850,
+          "benchmark": 13955
+        },
+        "eur": {
+          "central": 12366.071428571428,
+          "benchmark": 12459.821428571428
+        }
+      },
+      {
+        "horizon": "1 mese",
+        "target": "2026-12-08",
+        "fx": {
+          "central": 1.12,
+          "benchmark": 1.1165
+        },
+        "cash": {
+          "central": 13700,
+          "benchmark": 13955
+        },
+        "eur": {
+          "central": 12232.142857142857,
+          "benchmark": 12459.821428571428
+        }
+      },
+      {
+        "horizon": "3 mesi",
+        "target": "2027-02-08",
+        "fx": {
+          "central": 1.13,
+          "benchmark": 1.1165
+        },
+        "cash": {
+          "central": 13900,
+          "benchmark": 13955
+        },
+        "eur": {
+          "central": 12300.884955752214,
+          "benchmark": 12349.557522123894
+        }
+      },
+      {
+        "horizon": "6 mesi",
+        "target": "2027-05-08",
+        "fx": {
+          "central": 1.14,
+          "benchmark": 1.1165
+        },
+        "cash": {
+          "central": 14100,
+          "benchmark": 13955
+        },
+        "eur": {
+          "central": 12368.42105263158,
+          "benchmark": 12241.228070175439
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-11-09",
+    "origin": "Trascrizione dei centrali originali dai report ChatGPT del 7–16 novembre 2026; non ricalcolati. Base naive: ultima rilevazione riportata nel rispettivo report. Non è il testo completo.",
+    "forecasts": [
+      {
+        "horizon": "1 settimana",
+        "target": "2026-11-16",
+        "fx": {
+          "central": 1.12,
+          "benchmark": 1.1165
+        },
+        "cash": {
+          "central": 13850,
+          "benchmark": 13955
+        },
+        "eur": {
+          "central": 12366.071428571428,
+          "benchmark": 12459.821428571428
+        }
+      },
+      {
+        "horizon": "1 mese",
+        "target": "2026-12-09",
+        "fx": {
+          "central": 1.12,
+          "benchmark": 1.1165
+        },
+        "cash": {
+          "central": 13700,
+          "benchmark": 13955
+        },
+        "eur": {
+          "central": 12232.142857142857,
+          "benchmark": 12459.821428571428
+        }
+      },
+      {
+        "horizon": "3 mesi",
+        "target": "2027-02-09",
+        "fx": {
+          "central": 1.13,
+          "benchmark": 1.1165
+        },
+        "cash": {
+          "central": 13900,
+          "benchmark": 13955
+        },
+        "eur": {
+          "central": 12300.884955752214,
+          "benchmark": 12349.557522123894
+        }
+      },
+      {
+        "horizon": "6 mesi",
+        "target": "2027-05-09",
+        "fx": {
+          "central": 1.14,
+          "benchmark": 1.1165
+        },
+        "cash": {
+          "central": 14100,
+          "benchmark": 13955
+        },
+        "eur": {
+          "central": 12368.42105263158,
+          "benchmark": 12241.228070175439
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-11-10",
+    "origin": "Trascrizione dei centrali originali dai report ChatGPT del 7–16 novembre 2026; non ricalcolati. Base naive: ultima rilevazione riportata nel rispettivo report. Non è il testo completo.",
+    "forecasts": [
+      {
+        "horizon": "1 settimana",
+        "target": "2026-11-17",
+        "fx": {
+          "central": 1.12,
+          "benchmark": 1.1193
+        },
+        "cash": {
+          "central": 13950,
+          "benchmark": 14030
+        },
+        "eur": {
+          "central": 12455.357142857141,
+          "benchmark": 12526.785714285714
+        }
+      },
+      {
+        "horizon": "1 mese",
+        "target": "2026-12-10",
+        "fx": {
+          "central": 1.12,
+          "benchmark": 1.1193
+        },
+        "cash": {
+          "central": 13850,
+          "benchmark": 14030
+        },
+        "eur": {
+          "central": 12366.071428571428,
+          "benchmark": 12526.785714285714
+        }
+      },
+      {
+        "horizon": "3 mesi",
+        "target": "2027-02-10",
+        "fx": {
+          "central": 1.13,
+          "benchmark": 1.1193
+        },
+        "cash": {
+          "central": 14050,
+          "benchmark": 14030
+        },
+        "eur": {
+          "central": 12433.628318584071,
+          "benchmark": 12415.929203539825
+        }
+      },
+      {
+        "horizon": "6 mesi",
+        "target": "2027-05-10",
+        "fx": {
+          "central": 1.14,
+          "benchmark": 1.1193
+        },
+        "cash": {
+          "central": 14250,
+          "benchmark": 14030
+        },
+        "eur": {
+          "central": 12500.000000000002,
+          "benchmark": 12307.01754385965
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-11-11",
+    "origin": "Trascrizione dei centrali originali dai report ChatGPT del 7–16 novembre 2026; non ricalcolati. Base naive: ultima rilevazione riportata nel rispettivo report. Non è il testo completo.",
+    "forecasts": [
+      {
+        "horizon": "1 settimana",
+        "target": "2026-11-18",
+        "fx": {
+          "central": 1.12,
+          "benchmark": 1.1214
+        },
+        "cash": {
+          "central": 13950,
+          "benchmark": 13992
+        },
+        "eur": {
+          "central": 12455.357142857141,
+          "benchmark": 12492.857142857141
+        }
+      },
+      {
+        "horizon": "1 mese",
+        "target": "2026-12-11",
+        "fx": {
+          "central": 1.11,
+          "benchmark": 1.1214
+        },
+        "cash": {
+          "central": 13850,
+          "benchmark": 13992
+        },
+        "eur": {
+          "central": 12477.477477477476,
+          "benchmark": 12605.405405405405
+        }
+      },
+      {
+        "horizon": "3 mesi",
+        "target": "2027-02-11",
+        "fx": {
+          "central": 1.12,
+          "benchmark": 1.1214
+        },
+        "cash": {
+          "central": 14050,
+          "benchmark": 13992
+        },
+        "eur": {
+          "central": 12544.642857142855,
+          "benchmark": 12492.857142857141
+        }
+      },
+      {
+        "horizon": "6 mesi",
+        "target": "2027-05-11",
+        "fx": {
+          "central": 1.13,
+          "benchmark": 1.1214
+        },
+        "cash": {
+          "central": 14250,
+          "benchmark": 13992
+        },
+        "eur": {
+          "central": 12610.61946902655,
+          "benchmark": 12382.300884955754
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-11-12",
+    "origin": "Trascrizione dei centrali originali dai report ChatGPT del 7–16 novembre 2026; non ricalcolati. Base naive: ultima rilevazione riportata nel rispettivo report. Non è il testo completo.",
+    "forecasts": [
+      {
+        "horizon": "1 settimana",
+        "target": "2026-11-19",
+        "fx": {
+          "central": 1.11,
+          "benchmark": 1.1127
+        },
+        "cash": {
+          "central": 13800,
+          "benchmark": 13875.5
+        },
+        "eur": {
+          "central": 12432.432432432432,
+          "benchmark": 12500.45045045045
+        }
+      },
+      {
+        "horizon": "1 mese",
+        "target": "2026-12-12",
+        "fx": {
+          "central": 1.1,
+          "benchmark": 1.1127
+        },
+        "cash": {
+          "central": 13700,
+          "benchmark": 13875.5
+        },
+        "eur": {
+          "central": 12454.545454545454,
+          "benchmark": 12614.090909090908
+        }
+      },
+      {
+        "horizon": "3 mesi",
+        "target": "2027-02-12",
+        "fx": {
+          "central": 1.11,
+          "benchmark": 1.1127
+        },
+        "cash": {
+          "central": 13900,
+          "benchmark": 13875.5
+        },
+        "eur": {
+          "central": 12522.522522522522,
+          "benchmark": 12500.45045045045
+        }
+      },
+      {
+        "horizon": "6 mesi",
+        "target": "2027-05-12",
+        "fx": {
+          "central": 1.12,
+          "benchmark": 1.1127
+        },
+        "cash": {
+          "central": 14100,
+          "benchmark": 13875.5
+        },
+        "eur": {
+          "central": 12589.285714285714,
+          "benchmark": 12388.839285714284
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-11-13",
+    "origin": "Trascrizione dei centrali originali dai report ChatGPT del 7–16 novembre 2026; non ricalcolati. Base naive: ultima rilevazione riportata nel rispettivo report. Non è il testo completo.",
+    "forecasts": [
+      {
+        "horizon": "1 settimana",
+        "target": "2026-11-20",
+        "fx": {
+          "central": 1.1,
+          "benchmark": 1.1081
+        },
+        "cash": {
+          "central": 13650,
+          "benchmark": 13712
+        },
+        "eur": {
+          "central": 12409.090909090908,
+          "benchmark": 12465.454545454544
+        }
+      },
+      {
+        "horizon": "1 mese",
+        "target": "2026-12-13",
+        "fx": {
+          "central": 1.1,
+          "benchmark": 1.1081
+        },
+        "cash": {
+          "central": 13450,
+          "benchmark": 13712
+        },
+        "eur": {
+          "central": 12227.272727272726,
+          "benchmark": 12465.454545454544
+        }
+      },
+      {
+        "horizon": "3 mesi",
+        "target": "2027-02-13",
+        "fx": {
+          "central": 1.11,
+          "benchmark": 1.1081
+        },
+        "cash": {
+          "central": 13700,
+          "benchmark": 13712
+        },
+        "eur": {
+          "central": 12342.342342342341,
+          "benchmark": 12353.153153153153
+        }
+      },
+      {
+        "horizon": "6 mesi",
+        "target": "2027-05-13",
+        "fx": {
+          "central": 1.12,
+          "benchmark": 1.1081
+        },
+        "cash": {
+          "central": 14000,
+          "benchmark": 13712
+        },
+        "eur": {
+          "central": 12499.999999999998,
+          "benchmark": 12242.857142857141
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-11-14",
+    "origin": "Trascrizione dei centrali originali dai report ChatGPT del 7–16 novembre 2026; non ricalcolati. Base naive: ultima rilevazione riportata nel rispettivo report. Non è il testo completo.",
+    "forecasts": [
+      {
+        "horizon": "1 settimana",
+        "target": "2026-11-21",
+        "fx": {
+          "central": 1.1,
+          "benchmark": 1.1052
+        },
+        "cash": {
+          "central": 13550,
+          "benchmark": 13610
+        },
+        "eur": {
+          "central": 12318.181818181818,
+          "benchmark": 12372.727272727272
+        }
+      },
+      {
+        "horizon": "1 mese",
+        "target": "2026-12-14",
+        "fx": {
+          "central": 1.1,
+          "benchmark": 1.1052
+        },
+        "cash": {
+          "central": 13350,
+          "benchmark": 13610
+        },
+        "eur": {
+          "central": 12136.363636363636,
+          "benchmark": 12372.727272727272
+        }
+      },
+      {
+        "horizon": "3 mesi",
+        "target": "2027-02-14",
+        "fx": {
+          "central": 1.11,
+          "benchmark": 1.1052
+        },
+        "cash": {
+          "central": 13650,
+          "benchmark": 13610
+        },
+        "eur": {
+          "central": 12297.297297297297,
+          "benchmark": 12261.26126126126
+        }
+      },
+      {
+        "horizon": "6 mesi",
+        "target": "2027-05-14",
+        "fx": {
+          "central": 1.12,
+          "benchmark": 1.1052
+        },
+        "cash": {
+          "central": 14000,
+          "benchmark": 13610
+        },
+        "eur": {
+          "central": 12499.999999999998,
+          "benchmark": 12151.785714285714
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-11-15",
+    "origin": "Trascrizione dei centrali originali dai report ChatGPT del 7–16 novembre 2026; non ricalcolati. Base naive: ultima rilevazione riportata nel rispettivo report. Non è il testo completo.",
+    "forecasts": [
+      {
+        "horizon": "1 settimana",
+        "target": "2026-11-22",
+        "fx": {
+          "central": 1.1,
+          "benchmark": 1.1052
+        },
+        "cash": {
+          "central": 13550,
+          "benchmark": 13610
+        },
+        "eur": {
+          "central": 12318.181818181818,
+          "benchmark": 12372.727272727272
+        }
+      },
+      {
+        "horizon": "1 mese",
+        "target": "2026-12-15",
+        "fx": {
+          "central": 1.1,
+          "benchmark": 1.1052
+        },
+        "cash": {
+          "central": 13350,
+          "benchmark": 13610
+        },
+        "eur": {
+          "central": 12136.363636363636,
+          "benchmark": 12372.727272727272
+        }
+      },
+      {
+        "horizon": "3 mesi",
+        "target": "2027-02-15",
+        "fx": {
+          "central": 1.11,
+          "benchmark": 1.1052
+        },
+        "cash": {
+          "central": 13650,
+          "benchmark": 13610
+        },
+        "eur": {
+          "central": 12297.297297297297,
+          "benchmark": 12261.26126126126
+        }
+      },
+      {
+        "horizon": "6 mesi",
+        "target": "2027-05-15",
+        "fx": {
+          "central": 1.12,
+          "benchmark": 1.1052
+        },
+        "cash": {
+          "central": 14000,
+          "benchmark": 13610
+        },
+        "eur": {
+          "central": 12499.999999999998,
+          "benchmark": 12151.785714285714
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-11-16",
+    "origin": "Trascrizione dei centrali originali dai report ChatGPT del 7–16 novembre 2026; non ricalcolati. Base naive: ultima rilevazione riportata nel rispettivo report. Non è il testo completo.",
+    "forecasts": [
+      {
+        "horizon": "1 settimana",
+        "target": "2026-11-23",
+        "fx": {
+          "central": 1.1,
+          "benchmark": 1.1052
+        },
+        "cash": {
+          "central": 13500,
+          "benchmark": 13610
+        },
+        "eur": {
+          "central": 12272.727272727272,
+          "benchmark": 12372.727272727272
+        }
+      },
+      {
+        "horizon": "1 mese",
+        "target": "2026-12-16",
+        "fx": {
+          "central": 1.1,
+          "benchmark": 1.1052
+        },
+        "cash": {
+          "central": 13250,
+          "benchmark": 13610
+        },
+        "eur": {
+          "central": 12045.454545454544,
+          "benchmark": 12372.727272727272
+        }
+      },
+      {
+        "horizon": "3 mesi",
+        "target": "2027-02-16",
+        "fx": {
+          "central": 1.11,
+          "benchmark": 1.1052
+        },
+        "cash": {
+          "central": 13550,
+          "benchmark": 13610
+        },
+        "eur": {
+          "central": 12207.207207207206,
+          "benchmark": 12261.26126126126
+        }
+      },
+      {
+        "horizon": "6 mesi",
+        "target": "2027-05-16",
+        "fx": {
+          "central": 1.12,
+          "benchmark": 1.1052
+        },
+        "cash": {
+          "central": 13950,
+          "benchmark": 13610
+        },
+        "eur": {
+          "central": 12455.357142857141,
+          "benchmark": 12151.785714285714
+        }
+      }
+    ]
+  }
+]
