@@ -149,20 +149,35 @@ def fbx():
         except Exception as e:print("Freightos articolo:",str(e)[:150])
     if not out:raise ValueError("FBX13 non disponibile")
     return max(out,key=lambda x:x["date"])
+USTR="https://www.ustr.gov/about-us/policy-offices/press-office/press-releases"
+def ustr_news():
+    p=page(USTR)
+    result=[]
+    for url,title in p.links:
+        if not title or not re.search(r"\b(?:China|tariff[s]?|Section 301|WTO|trade agreement|trade deal|trade policy)\b",title,re.I):continue
+        if urllib.parse.urlsplit(url).hostname not in ("ustr.gov","www.ustr.gov") or "/press-releases/" not in url:continue
+        m=re.search(r"(\d{4}-\d{2}-\d{2})\s+"+re.escape(title),p.text)
+        if not m:continue
+        d=date.fromisoformat(m[1])
+        if d<=TODAY and (TODAY-d).days<=45:
+            result.append({"date":str(d),"title":title,"source":url})
+    if not result:raise ValueError("nessun comunicato datato riconosciuto")
+    return sorted({x["source"]:x for x in result}.values(),key=lambda x:x["date"],reverse=True)[:8]
 def dump(p,obj):
     p.parent.mkdir(parents=True,exist_ok=True)
     tmp=p.with_suffix(".tmp");tmp.write_text(json.dumps(obj,ensure_ascii=False,indent=2,allow_nan=False)+"\n");tmp.replace(p)
 def main():
     current=DATA/"market_context.json"
-    try:old=json.loads(current.read_text()).get("series",{})
-    except (OSError,ValueError):old={}
+    try:previous=json.loads(current.read_text())
+    except (OSError,ValueError):previous={}
+    old=previous.get("series",{})
     found={};fail={}
     def collect(key,fn):
         try:return key,fn(),None
         except Exception as e:return key,None,str(e)[:180]
     with ThreadPoolExecutor(max_workers=5) as ex:
         jobs=[ex.submit(collect,k,lambda k=k,s=s:fred(k,s)) for k,s in SPECS.items()]
-        jobs.extend([ex.submit(collect,"pmi",pmi),ex.submit(collect,"drewry",drewry),ex.submit(collect,"fbx13",fbx)])
+        jobs.extend([ex.submit(collect,"pmi",pmi),ex.submit(collect,"drewry",drewry),ex.submit(collect,"fbx13",fbx),ex.submit(collect,"ustr_news",ustr_news)])
         for j in jobs:
             k,v,e=j.result()
             if e:fail[k]=e
@@ -180,9 +195,11 @@ def main():
                    acquisition="ok" if new else fail.get(k,fail.get("drewry","dato non trovato o meno recente")) if k in ("wci","genoa") else fail.get(k,"dato non trovato o meno recente"))
         series[k]=row
         print(k,row["status"],row.get("date","—"),row.get("value","—"),row["acquisition"])
-    obj={"date":str(TODAY),"checked_at":NOW.isoformat(),"series":series,
+    news=found.get("ustr_news")
+    news_obj={"status":"ok" if news else "non aggiornato","checked_at":NOW.isoformat(),"source":USTR,"items":news or previous.get("trade_news",{}).get("items",[]),"error":fail.get("ustr_news")}
+    obj={"trade_news":news_obj,"date":str(TODAY),"checked_at":NOW.isoformat(),"series":series,
          "note":"Contesto osservato, non input ponderati del modello. Tassi Fed effettivi e BCE depositi non equivalenti; DXY non disponibile, indice ampio USD distinto. PMI e CPI: mese di riferimento; FBX13: data pubblicazione, variazione settimanale, non prezzo. Benchmark non sono offerte 40HQ. Date diverse per frequenze e ritardi di rilascio.",
-         "limits":"SHFE/COMEX, inflazione area euro, miniere, dazi e geopolitica: nessun feed verificato; non dedurre assenza di rischio."}
+         "limits":"SHFE/COMEX, inflazione area euro, miniere e geopolitica globale: nessun feed verificato. USTR: solo comunicati USA, non quadro esaustivo dei dazi; non dedurre assenza di rischio."}
     dump(current,obj)
     archive=DATA/"reports"/"context"/(str(TODAY)+".json")
     if not archive.exists():dump(archive,obj)
