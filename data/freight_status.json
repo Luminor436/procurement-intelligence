@@ -1,59 +1,67 @@
 {
-  "status": "stale",
-  "checked_at_utc": "2026-12-29T08:15:11.899915+00:00",
+  "status": "ok",
+  "checked_at_utc": "2026-12-29T08:16:12.233869+00:00",
   "ports": {
     "Tianjin": {
-      "status": "stale",
-      "count": 1,
-      "latest_date": "2026-11-10",
-      "age_days": 49,
+      "status": "ok",
+      "count": 2,
+      "latest_date": "2026-12-28",
+      "age_days": 1,
       "latest_quote": {
-        "date": "2026-11-10",
-        "usd": 4394.0,
-        "carrier": "Hapag-Lloyd",
+        "date": "2026-12-28",
+        "usd": 7480.0,
+        "carrier": "RateSeek (minimo indicativo)",
         "category": "PUBLIC_INDICATIVE",
         "source": "https://www.rateseek.cn/en/fcl/cntjn-itgoa",
         "file": "public_freight_rates.csv",
-        "valid_to": "2026-11-24"
+        "valid_to": "2027-01-25"
       }
     },
     "Shenzhen": {
-      "status": "stale",
-      "count": 1,
-      "latest_date": "2026-09-28",
-      "age_days": 92,
+      "status": "ok",
+      "count": 2,
+      "latest_date": "2026-12-28",
+      "age_days": 1,
       "latest_quote": {
-        "date": "2026-09-28",
-        "usd": 4270.0,
-        "carrier": "Yang Ming",
+        "date": "2026-12-28",
+        "usd": 7656.0,
+        "carrier": "RateSeek (minimo indicativo)",
         "category": "PUBLIC_INDICATIVE",
-        "source": "https://en.ufsoo.com/fcl/shenzhen-to-genova-yml-1178109-7683.html",
+        "source": "https://www.rateseek.cn/en/fcl/cnszx-itgoa",
         "file": "public_freight_rates.csv",
-        "valid_to": "2026-11-24"
+        "valid_to": "2027-01-25"
       }
     },
     "Ningbo": {
-      "status": "stale",
-      "count": 1,
-      "latest_date": "2026-11-10",
-      "age_days": 49,
+      "status": "ok",
+      "count": 2,
+      "latest_date": "2026-12-28",
+      "age_days": 1,
       "latest_quote": {
-        "date": "2026-11-10",
-        "usd": 4477.0,
-        "carrier": "Evergreen",
+        "date": "2026-12-28",
+        "usd": 6380.0,
+        "carrier": "RateSeek (minimo indicativo)",
         "category": "PUBLIC_INDICATIVE",
         "source": "https://www.rateseek.cn/en/fcl/cnnbo-itgoa",
         "file": "public_freight_rates.csv",
-        "valid_to": "2026-12-08"
+        "valid_to": "2027-01-25"
       }
     },
     "Shanghai": {
-      "status": "no_quotes",
-      "count": 0,
-      "latest_date": null,
-      "age_days": null,
-      "latest_quote": null
+      "status": "ok",
+      "count": 1,
+      "latest_date": "2026-12-28",
+      "age_days": 1,
+      "latest_quote": {
+        "date": "2026-12-28",
+        "usd": 7194.0,
+        "carrier": "RateSeek (minimo indicativo)",
+        "category": "PUBLIC_INDICATIVE",
+        "source": "https://www.rateseek.cn/en/fcl/cnsha-itgoa",
+        "file": "public_freight_rates.csv",
+        "valid_to": "2027-01-25"
+      }
     }
   },
-  "warning": "Controllare le quotazioni mancanti o obsolete"
+  "warning": null
 }
