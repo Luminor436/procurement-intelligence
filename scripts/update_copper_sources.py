@@ -102,7 +102,17 @@ def main():
     if latest:
         status['latest_market_date'] = latest.isoformat()
         status['calendar_age_days'] = (now.date()-latest).days
-        if status['calendar_age_days'] > 4: status['result']='stale'
+        days = [latest + timedelta(days=n) for n in range(1, (now.date()-latest).days+1)]
+        # Count completed weekdays only, not the current publication day; UK Christmas/Boxing Day observed.
+        def closed(d):
+            holidays = set()
+            for dd in (date(d.year,12,25), date(d.year,12,26)):
+                observed=dd
+                while observed.weekday()>=5 or observed in holidays: observed+=timedelta(days=1)
+                holidays.add(observed)
+            return d.weekday()>=5 or d in holidays or (d.month,d.day)==(1,1)
+        status['completed_business_days_since_quote']=sum(not closed(d) for d in days if d<now.date())
+        if status['completed_business_days_since_quote'] > 2: status['result']='stale'
     # Always write status; never replace validated legacy dataset on error.
     (DATA/'copper_sources_status.json').write_text(json.dumps(status,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     if wm:
