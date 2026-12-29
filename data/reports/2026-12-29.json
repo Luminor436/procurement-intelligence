@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-29",
+  "issued_at": "2026-12-29T09:15:01.681833+01:00",
+  "market_closed_weekend": false,
+  "indicators": {
+    "fx": {
+      "date": "2026-12-28",
+      "value": 1.0677,
+      "change_1": -0.17,
+      "change_5": -0.25,
+      "change_30": -2.56
+    },
+    "cash": {
+      "date": "2026-12-24",
+      "value": 11946.0,
+      "change_1": 0.87,
+      "change_5": 0.45,
+      "change_30": -0.74
+    },
+    "eur": {
+      "date": "2026-12-24",
+      "value": 11169.705469845723,
+      "change_1": 0.71,
+      "change_5": 0.6,
+      "change_30": 1.75
+    },
+    "three_month": {
+      "date": "2026-12-24",
+      "value": 12000.0,
+      "change_1": 0.75,
+      "change_5": 0.32,
+      "change_30": -0.46
+    },
+    "stocks": {
+      "date": "2026-12-24",
+      "value": 351200.0,
+      "change_1": 0.4,
+      "change_5": 3.01,
+      "change_30": 3.96
+    }
+  },
+  "copper_source_status": {
+    "checked_at": "2026-12-29T02:10:24.354434+01:00",
+    "ft": {
+      "date": "2026-12-24",
+      "cash_usd_t": 11946.0,
+      "cash_eur_t_lme_fx": 11172.0,
+      "source": "FT Mercati",
+      "url": "https://www.ftmercati.com/en/quotazioni.html"
+    },
+    "westmetall": {
+      "date": "2026-12-24",
+      "cash_usd_t": 11946.0,
+      "three_month_usd_t": 12000.0,
+      "lme_stocks_t": 351200.0,
+      "source": "Westmetall",
+      "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash"
+    },
+    "result": "stale",
+    "errors": [],
+    "warning": "Sources may have usage or redistribution restrictions; confirm before public publication.",
+    "comparison": {
+      "date": "2026-12-24",
+      "difference_usd_t": 0.0,
+      "difference_pct": 0.0
+    },
+    "latest_market_date": "2026-12-24",
+    "calendar_age_days": 5
+  },
+  "forecasts": [],
+  "monthly": [
+    {
+      "month": "2026-01",
+      "mean": 13088.880952380952,
+      "n": 21,
+      "partial": false
+    },
+    {
+      "month": "2026-02",
+      "mean": 12967.825,
+      "n": 20,
+      "partial": false
+    },
+    {
+      "month": "2026-03",
+      "mean": 12498.977272727272,
+      "n": 22,
+      "partial": false
+    },
+    {
+      "month": "2026-04",
+      "mean": 12891.375,
+      "n": 20,
+      "partial": false
+    },
+    {
+      "month": "2026-05",
+      "mean": 13507.131578947368,
+      "n": 19,
+      "partial": false
+    },
+    {
+      "month": "2026-06",
+      "mean": 13574.318181818182,
+      "n": 22,
+      "partial": false
+    },
+    {
+      "month": "2026-07",
+      "mean": 13525.173913043478,
+      "n": 23,
+      "partial": false
+    },
+    {
+      "month": "2026-08",
+      "mean": 14353.4,
+      "n": 20,
+      "partial": false
+    },
+    {
+      "month": "2026-09",
+      "mean": 14483.386363636364,
+      "n": 22,
+      "partial": false
+    },
+    {
+      "month": "2026-10",
+      "mean": 14532.477272727272,
+      "n": 22,
+      "partial": false
+    },
+    {
+      "month": "2026-11",
+      "mean": 13165.880952380952,
+      "n": 21,
+      "partial": false
+    },
+    {
+      "month": "2026-12",
+      "mean": 11990.25,
+      "n": 18,
+      "partial": true
+    }
+  ],
+  "alerts": [
+    "EUR/USD sotto 1,10"
+  ],
+  "model": "v1: media aritmetica di persistenza, trend 20/60 attenuato e mean reversion; rame anche curva 3M, se allineata. Range da volatilità logaritmica recente scalata per orizzonte (fattore illustrativo 1,5), non intervalli statistici. Macro e tassi non acquisiti: nessun peso inventato. Confidenza bassa; non ML; non consenso analisti.",
+  "sources": {
+    "fx": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+    "cash": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash",
+    "crosscheck": "https://www.ftmercati.com/en/quotazioni.html"
+  },
+  "signal": "ATTENDI (solo quota flessibile; dati non verificati)",
+  "decision": "Proteggere ordini indispensabili e lead time; non rinviare fabbisogno critico. Separare esposizione USD, media LME mensile e offerta logistica. Stockout e CNY richiedono dati aziendali/fornitore; non stimati.",
+  "macro_limits": "Fed/BCE, rendimenti, DXY, CPI, PMI Cina, CNY, SHFE/COMEX, miniere, dazi e geopolitica: feed non collegati; situazione non verificata. Non usare l'assenza di aggiornamenti come assenza di rischio.",
+  "example": {
+    "date": "2026-12-24",
+    "invoice_eur": 187003.27255726978,
+    "copper_eur": 11169.705469845723,
+    "total_separate_exposures_eur": 198172.9780271155
+  }
+}
