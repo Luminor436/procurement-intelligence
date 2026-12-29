@@ -76,7 +76,7 @@ def main():
     status=read_status("copper_sources_status.json"); series={"fx":fx,"cash":cu,"eur":eur}
     report={"date":str(today),"issued_at":now.isoformat(),"market_closed_weekend":today.weekday()>=5,
             "indicators":{k:indicator(v) for k,v in {**series,"three_month":m3,"stocks":stocks}.items()},"copper_source_status":status,"forecasts":[],"monthly":[],"alerts":[],
-            "model":"v1: media aritmetica di persistenza, trend 20/60 attenuato e mean reversion; rame anche curva 3M, se allineata. Range da volatilità logaritmica recente scalata per orizzonte (fattore illustrativo 1,5), non intervalli statistici. Macro e tassi non acquisiti: nessun peso inventato. Confidenza bassa; non ML; non consenso analisti.",
+            "model":"v1: media aritmetica di persistenza, trend 20/60 attenuato e mean reversion; rame anche curva 3M, se allineata. Range da volatilità logaritmica recente scalata per orizzonte (fattore illustrativo 1,5), non intervalli statistici. Macro e tassi consultabili separatamente: non usati nella formula, nessun peso inventato. Confidenza bassa; non ML; non consenso analisti.",
             "sources":{"fx":"https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html","cash":"https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash","crosscheck":"https://www.ftmercati.com/en/quotazioni.html"}}
     if fx:
         x=next(reversed(fx.values()))
@@ -90,7 +90,7 @@ def main():
     good=bool(common and len(common)>=20 and (today-common[-1]).days<=7 and status.get("result") in ("verified","single_source_only"))
     report["signal"]="SCAGLIONA" if good else "ATTENDI (solo quota flessibile; dati non verificati)"
     report["decision"]="Proteggere ordini indispensabili e lead time; non rinviare fabbisogno critico. Separare esposizione USD, media LME mensile e offerta logistica. Stockout e CNY richiedono dati aziendali/fornitore; non stimati."
-    report["macro_limits"]="Fed/BCE, rendimenti, DXY, CPI, PMI Cina, CNY, SHFE/COMEX, miniere, dazi e geopolitica: feed non collegati; situazione non verificata. Non usare l'assenza di aggiornamenti come assenza di rischio."
+    report["macro_limits"]="Driver macro e benchmark: snapshot separato della stessa data, se disponibile. Non costituiscono input calibrati del modello; non usare l'assenza di aggiornamenti come assenza di rischio."
     if common:
         d=common[-1];report["example"]={"date":str(d),"invoice_eur":200000/fx[d],"copper_eur":eur[d],"total_separate_exposures_eur":(200000+cu[d])/fx[d]}
         for h,horizon,target in [(5,"1 settimana",today+timedelta(days=7)),(22,"1 mese",add_month(today,1)),(66,"3 mesi",add_month(today,3)),(132,"6 mesi",add_month(today,6))]:
