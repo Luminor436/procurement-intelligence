@@ -1,0 +1,178 @@
+{
+  "trade_news": {
+    "status": "ok",
+    "checked_at": "2026-12-30T15:17:39.674455+01:00",
+    "source": "https://www.ustr.gov/about-us/policy-offices/press-office/press-releases",
+    "items": [
+      {
+        "date": "2026-12-21",
+        "title": "U.S.-Colombia Trade Deal Draws Praise from American Farmers, Producers, and Manufacturers",
+        "source": "https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/december/us-colombia-trade-deal-draws-praise-american-farmers-producers-and-manufacturers"
+      },
+      {
+        "date": "2026-12-14",
+        "title": "Ambassador Greer Issues Statement on the U.S.-India Bilateral Trade Agreement",
+        "source": "https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ambassador-greer-issues-statement-us-india-bilateral-trade-agreement"
+      },
+      {
+        "date": "2026-12-11",
+        "title": "USTR Makes Determinations in Section 301 Investigation of Mexico Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+        "source": "https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ustr-makes-determinations-section-301-investigation-mexico-relating-structural-excess-capacity-and"
+      },
+      {
+        "date": "2026-12-11",
+        "title": "Op-Ed by Ambassador Jamieson Greer: Why Trump’s targeted tariffs are needed",
+        "source": "https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/december/op-ed-ambassador-jamieson-greer-why-trumps-targeted-tariffs-are-needed"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "American Farmers, Manufacturers, and Producers Praise the Trump Administration’s Proposed Tariff Action to Chart a More Sustainable Course for the World Economy",
+        "source": "https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/december/american-farmers-manufacturers-and-producers-praise-trump-administrations-proposed-tariff-action"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "American Farmers and Businesses Applaud President Trump’s Proposed Modifications to the Section 301 Action Regarding Brazil’s Unreasonable Acts, Polices, and Practices",
+        "source": "https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/december/american-farmers-and-businesses-applaud-president-trumps-proposed-modifications-section-301-action"
+      },
+      {
+        "date": "2026-11-25",
+        "title": "Readout of First Meeting of the Agricultural Working Group Under the Framework of the U.S.-China Board of Trade",
+        "source": "https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/november/readout-first-meeting-agricultural-working-group-under-framework-us-china-board-trade"
+      },
+      {
+        "date": "2026-11-25",
+        "title": "USTR Invites Public Comment on Proposed Modifications of the Section 301 Action Regarding Brazil’s Unreasonable Acts, Policies, and Practices",
+        "source": "https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-invites-public-comment-proposed-modifications-section-301-action-regarding-brazils-unreasonable"
+      }
+    ],
+    "error": null
+  },
+  "date": "2026-12-30",
+  "checked_at": "2026-12-30T15:17:39.674455+01:00",
+  "series": {
+    "fed": {
+      "date": "2026-12-28",
+      "value": 4.14,
+      "source": "https://fred.stlouisfed.org/series/DFF",
+      "label": "Fed: tasso effettivo overnight",
+      "unit": "%",
+      "checked_at": "2026-12-30T15:17:39.674455+01:00",
+      "age_days": 2,
+      "status": "aggiornato",
+      "acquisition": "ok"
+    },
+    "ecb": {
+      "date": "2026-12-30",
+      "value": 2.75,
+      "source": "https://fred.stlouisfed.org/series/ECBDFR",
+      "label": "BCE: tasso sui depositi",
+      "unit": "%",
+      "checked_at": "2026-12-30T15:17:39.674455+01:00",
+      "age_days": 0,
+      "status": "aggiornato",
+      "acquisition": "ok"
+    },
+    "us10": {
+      "date": "2026-12-28",
+      "value": 5.04,
+      "source": "https://fred.stlouisfed.org/series/DGS10",
+      "label": "Treasury USA 10 anni",
+      "unit": "%",
+      "checked_at": "2026-12-30T15:17:39.674455+01:00",
+      "age_days": 2,
+      "status": "aggiornato",
+      "acquisition": "ok"
+    },
+    "de10": {
+      "date": "2026-11-01",
+      "value": 3.2955,
+      "source": "https://fred.stlouisfed.org/series/IRLTLT01DEM156N",
+      "label": "Titoli di Stato Germania 10 anni (media mensile)",
+      "unit": "%",
+      "checked_at": "2026-12-30T15:17:39.674455+01:00",
+      "age_days": 59,
+      "status": "aggiornato",
+      "acquisition": "ok"
+    },
+    "usd": {
+      "date": "2026-12-24",
+      "value": 125.3748,
+      "source": "https://fred.stlouisfed.org/series/DTWEXBGS",
+      "label": "Indice ampio USD (non DXY)",
+      "unit": "indice",
+      "checked_at": "2026-12-30T15:17:39.674455+01:00",
+      "age_days": 6,
+      "status": "aggiornato",
+      "acquisition": "ok"
+    },
+    "cny": {
+      "date": "2026-12-24",
+      "value": 6.6785,
+      "source": "https://fred.stlouisfed.org/series/DEXCHUS",
+      "label": "USD/CNY",
+      "unit": "CNY/USD",
+      "checked_at": "2026-12-30T15:17:39.674455+01:00",
+      "age_days": 6,
+      "status": "aggiornato",
+      "acquisition": "ok"
+    },
+    "cpi": {
+      "date": "2026-11-01",
+      "value": 3.73,
+      "source": "https://fred.stlouisfed.org/series/CPIAUCSL",
+      "label": "Inflazione USA CPI (var. annua, destag.)",
+      "unit": "% a/a",
+      "checked_at": "2026-12-30T15:17:39.674455+01:00",
+      "age_days": 59,
+      "status": "aggiornato",
+      "acquisition": "ok"
+    },
+    "pmi": {
+      "date": "2026-11-01",
+      "value": 49.4,
+      "source": "https://www.stats.gov.cn/english/PressRelease/202612/t20261201_1965979.html",
+      "label": "PMI manifatturiero Cina (NBS)",
+      "unit": "indice",
+      "checked_at": "2026-12-30T15:17:39.674455+01:00",
+      "age_days": 59,
+      "status": "aggiornato",
+      "acquisition": "ok"
+    },
+    "wci": {
+      "date": "2026-12-17",
+      "value": 4609.0,
+      "source": "https://www.drewry.co.uk/supply-chain-advisors/world-container-index-weekly-update/world-container-index-assessed-by-drewry",
+      "label": "Drewry WCI globale",
+      "unit": "USD/40ft",
+      "checked_at": "2026-12-30T15:17:39.674455+01:00",
+      "age_days": 13,
+      "status": "aggiornato",
+      "acquisition": "ok"
+    },
+    "genoa": {
+      "date": "2026-12-17",
+      "value": 6670.0,
+      "source": "https://www.drewry.co.uk/supply-chain-advisors/world-container-index-weekly-update/world-container-index-assessed-by-drewry",
+      "label": "Drewry Shanghai–Genova",
+      "unit": "USD/40ft",
+      "checked_at": "2026-12-30T15:17:39.674455+01:00",
+      "age_days": 13,
+      "status": "aggiornato",
+      "acquisition": "ok"
+    },
+    "fbx13": {
+      "date": "2026-12-30",
+      "value": 2.0,
+      "source": "https://www.freightos.com/freight-resources/us-cn-truce-extended-to-july-but-frontloading-still-a-factor-december-29-2026-update/",
+      "date_kind": "pubblicazione",
+      "label": "Freightos FBX13 Asia–Mediterraneo",
+      "unit": "% settimanale",
+      "checked_at": "2026-12-30T15:17:39.674455+01:00",
+      "age_days": 0,
+      "status": "aggiornato",
+      "acquisition": "ok"
+    }
+  },
+  "note": "Contesto osservato, non input ponderati del modello. Tassi Fed effettivi e BCE depositi non equivalenti; DXY non disponibile, indice ampio USD distinto. PMI e CPI: mese di riferimento; FBX13: data pubblicazione, variazione settimanale, non prezzo. Benchmark non sono offerte 40HQ. Date diverse per frequenze e ritardi di rilascio.",
+  "limits": "SHFE/COMEX, inflazione area euro, miniere e geopolitica globale: nessun feed verificato. USTR: solo comunicati USA, non quadro esaustivo dei dazi; non dedurre assenza di rischio."
+}

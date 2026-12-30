@@ -1,7 +1,7 @@
 {
   "trade_news": {
     "status": "ok",
-    "checked_at": "2026-12-29T09:55:03.460121+01:00",
+    "checked_at": "2026-12-30T15:17:39.674455+01:00",
     "source": "https://www.ustr.gov/about-us/policy-offices/press-office/press-releases",
     "items": [
       {
@@ -47,39 +47,39 @@
     ],
     "error": null
   },
-  "date": "2026-12-29",
-  "checked_at": "2026-12-29T09:55:03.460121+01:00",
+  "date": "2026-12-30",
+  "checked_at": "2026-12-30T15:17:39.674455+01:00",
   "series": {
     "fed": {
-      "date": "2026-12-25",
+      "date": "2026-12-28",
       "value": 4.14,
       "source": "https://fred.stlouisfed.org/series/DFF",
       "label": "Fed: tasso effettivo overnight",
       "unit": "%",
-      "checked_at": "2026-12-29T09:55:03.460121+01:00",
-      "age_days": 4,
+      "checked_at": "2026-12-30T15:17:39.674455+01:00",
+      "age_days": 2,
       "status": "aggiornato",
       "acquisition": "ok"
     },
     "ecb": {
-      "date": "2026-12-28",
+      "date": "2026-12-30",
       "value": 2.75,
       "source": "https://fred.stlouisfed.org/series/ECBDFR",
       "label": "BCE: tasso sui depositi",
       "unit": "%",
-      "checked_at": "2026-12-29T09:55:03.460121+01:00",
-      "age_days": 1,
+      "checked_at": "2026-12-30T15:17:39.674455+01:00",
+      "age_days": 0,
       "status": "aggiornato",
       "acquisition": "ok"
     },
     "us10": {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "value": 5.04,
       "source": "https://fred.stlouisfed.org/series/DGS10",
       "label": "Treasury USA 10 anni",
       "unit": "%",
-      "checked_at": "2026-12-29T09:55:03.460121+01:00",
-      "age_days": 5,
+      "checked_at": "2026-12-30T15:17:39.674455+01:00",
+      "age_days": 2,
       "status": "aggiornato",
       "acquisition": "ok"
     },
@@ -89,8 +89,8 @@
       "source": "https://fred.stlouisfed.org/series/IRLTLT01DEM156N",
       "label": "Titoli di Stato Germania 10 anni (media mensile)",
       "unit": "%",
-      "checked_at": "2026-12-29T09:55:03.460121+01:00",
-      "age_days": 58,
+      "checked_at": "2026-12-30T15:17:39.674455+01:00",
+      "age_days": 59,
       "status": "aggiornato",
       "acquisition": "ok"
     },
@@ -100,8 +100,8 @@
       "source": "https://fred.stlouisfed.org/series/DTWEXBGS",
       "label": "Indice ampio USD (non DXY)",
       "unit": "indice",
-      "checked_at": "2026-12-29T09:55:03.460121+01:00",
-      "age_days": 5,
+      "checked_at": "2026-12-30T15:17:39.674455+01:00",
+      "age_days": 6,
       "status": "aggiornato",
       "acquisition": "ok"
     },
@@ -111,8 +111,8 @@
       "source": "https://fred.stlouisfed.org/series/DEXCHUS",
       "label": "USD/CNY",
       "unit": "CNY/USD",
-      "checked_at": "2026-12-29T09:55:03.460121+01:00",
-      "age_days": 5,
+      "checked_at": "2026-12-30T15:17:39.674455+01:00",
+      "age_days": 6,
       "status": "aggiornato",
       "acquisition": "ok"
     },
@@ -122,8 +122,8 @@
       "source": "https://fred.stlouisfed.org/series/CPIAUCSL",
       "label": "Inflazione USA CPI (var. annua, destag.)",
       "unit": "% a/a",
-      "checked_at": "2026-12-29T09:55:03.460121+01:00",
-      "age_days": 58,
+      "checked_at": "2026-12-30T15:17:39.674455+01:00",
+      "age_days": 59,
       "status": "aggiornato",
       "acquisition": "ok"
     },
@@ -133,8 +133,8 @@
       "source": "https://www.stats.gov.cn/english/PressRelease/202612/t20261201_1965979.html",
       "label": "PMI manifatturiero Cina (NBS)",
       "unit": "indice",
-      "checked_at": "2026-12-29T09:55:03.460121+01:00",
-      "age_days": 58,
+      "checked_at": "2026-12-30T15:17:39.674455+01:00",
+      "age_days": 59,
       "status": "aggiornato",
       "acquisition": "ok"
     },
@@ -144,8 +144,8 @@
       "source": "https://www.drewry.co.uk/supply-chain-advisors/world-container-index-weekly-update/world-container-index-assessed-by-drewry",
       "label": "Drewry WCI globale",
       "unit": "USD/40ft",
-      "checked_at": "2026-12-29T09:55:03.460121+01:00",
-      "age_days": 12,
+      "checked_at": "2026-12-30T15:17:39.674455+01:00",
+      "age_days": 13,
       "status": "aggiornato",
       "acquisition": "ok"
     },
@@ -155,20 +155,20 @@
       "source": "https://www.drewry.co.uk/supply-chain-advisors/world-container-index-weekly-update/world-container-index-assessed-by-drewry",
       "label": "Drewry Shanghai–Genova",
       "unit": "USD/40ft",
-      "checked_at": "2026-12-29T09:55:03.460121+01:00",
-      "age_days": 12,
+      "checked_at": "2026-12-30T15:17:39.674455+01:00",
+      "age_days": 13,
       "status": "aggiornato",
       "acquisition": "ok"
     },
     "fbx13": {
-      "date": "2026-12-23",
-      "value": 4.0,
-      "source": "https://www.freightos.com/freight-resources/transpac-ocean-rates-rebounding-on-possible-frontloading-december-15-2026-update/",
+      "date": "2026-12-30",
+      "value": 2.0,
+      "source": "https://www.freightos.com/freight-resources/us-cn-truce-extended-to-july-but-frontloading-still-a-factor-december-29-2026-update/",
       "date_kind": "pubblicazione",
       "label": "Freightos FBX13 Asia–Mediterraneo",
       "unit": "% settimanale",
-      "checked_at": "2026-12-29T09:55:03.460121+01:00",
-      "age_days": 6,
+      "checked_at": "2026-12-30T15:17:39.674455+01:00",
+      "age_days": 0,
       "status": "aggiornato",
       "acquisition": "ok"
     }
