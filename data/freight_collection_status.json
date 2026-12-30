@@ -1,32 +1,24 @@
 {
-  "checked_at_utc": "2026-12-29T14:27:33.816411+00:00",
+  "checked_at_utc": "2026-12-30T13:35:36.776935+00:00",
   "ports": {
     "Tianjin": {
-      "status": "ok",
-      "source_date": "2026-12-28",
-      "valid_to": "2027-01-25",
-      "usd": 7480.0,
+      "status": "error",
+      "error": "valore discordante per stessa data fonte; richiede verifica",
       "source": "https://www.rateseek.cn/en/fcl/cntjn-itgoa"
     },
     "Shenzhen": {
-      "status": "ok",
-      "source_date": "2026-12-28",
-      "valid_to": "2027-01-25",
-      "usd": 7656.0,
+      "status": "error",
+      "error": "valore discordante per stessa data fonte; richiede verifica",
       "source": "https://www.rateseek.cn/en/fcl/cnszx-itgoa"
     },
     "Ningbo": {
-      "status": "ok",
-      "source_date": "2026-12-28",
-      "valid_to": "2027-01-25",
-      "usd": 6380.0,
+      "status": "error",
+      "error": "valore discordante per stessa data fonte; richiede verifica",
       "source": "https://www.rateseek.cn/en/fcl/cnnbo-itgoa"
     },
     "Shanghai": {
-      "status": "ok",
-      "source_date": "2026-12-28",
-      "valid_to": "2027-01-25",
-      "usd": 7194.0,
+      "status": "error",
+      "error": "valore discordante per stessa data fonte; richiede verifica",
       "source": "https://www.rateseek.cn/en/fcl/cnsha-itgoa"
     }
   },
