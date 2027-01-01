@@ -1,0 +1,299 @@
+{
+  "date": "2027-01-01",
+  "issued_at": "2027-01-01T15:56:49.397874+01:00",
+  "market_closed_weekend": false,
+  "indicators": {
+    "fx": {
+      "date": "2026-12-31",
+      "value": 1.0585,
+      "change_1": -0.11,
+      "change_5": -0.87,
+      "change_30": -2.95
+    },
+    "cash": {
+      "date": "2026-12-30",
+      "value": 11985.0,
+      "change_1": 0.49,
+      "change_5": 0.2,
+      "change_30": -1.58
+    },
+    "eur": {
+      "date": "2026-12-30",
+      "value": 11309.804661696706,
+      "change_1": 1.11,
+      "change_5": 1.24,
+      "change_30": 1.18
+    },
+    "three_month": {
+      "date": "2026-12-30",
+      "value": 12016.5,
+      "change_1": 0.18,
+      "change_5": -0.12,
+      "change_30": -1.29
+    },
+    "stocks": {
+      "date": "2026-12-30",
+      "value": 350525.0,
+      "change_1": -0.06,
+      "change_5": 0.29,
+      "change_30": 1.26
+    }
+  },
+  "copper_source_status": {
+    "checked_at": "2026-12-31T23:44:43.720639+01:00",
+    "ft": {
+      "date": "2026-12-30",
+      "cash_usd_t": 11985.0,
+      "cash_eur_t_lme_fx": 11299.0,
+      "source": "FT Mercati",
+      "url": "https://www.ftmercati.com/en/quotazioni.html"
+    },
+    "westmetall": {
+      "date": "2026-12-30",
+      "cash_usd_t": 11985.0,
+      "three_month_usd_t": 12016.5,
+      "lme_stocks_t": 350525.0,
+      "source": "Westmetall",
+      "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash"
+    },
+    "result": "verified",
+    "errors": [],
+    "warning": "Sources may have usage or redistribution restrictions; confirm before public publication.",
+    "comparison": {
+      "date": "2026-12-30",
+      "difference_usd_t": 0.0,
+      "difference_pct": 0.0
+    },
+    "latest_market_date": "2026-12-30",
+    "calendar_age_days": 1,
+    "completed_business_days_since_quote": 0
+  },
+  "forecasts": [
+    {
+      "horizon": "1 settimana",
+      "target": "2027-01-08",
+      "fx": {
+        "central": 1.0563,
+        "low": 1.0449,
+        "high": 1.0679,
+        "benchmark": 1.0597,
+        "direction": "ribasso",
+        "momentum20_pct": -2.84,
+        "momentum60_pct": -5.96
+      },
+      "cash": {
+        "central": 11918.5898,
+        "low": 11424.3967,
+        "high": 12434.1605,
+        "benchmark": 11985.0,
+        "direction": "ribasso",
+        "momentum20_pct": -2.5,
+        "momentum60_pct": -17.37
+      },
+      "eur": {
+        "central": 11283.337877496922,
+        "low": 10698.002341043168,
+        "high": 11899.856924107571,
+        "benchmark": 11309.804661696706,
+        "direction": "ribasso"
+      }
+    },
+    {
+      "horizon": "1 mese",
+      "target": "2027-02-01",
+      "fx": {
+        "central": 1.0539,
+        "low": 1.0301,
+        "high": 1.0782,
+        "benchmark": 1.0597,
+        "direction": "ribasso",
+        "momentum20_pct": -2.84,
+        "momentum60_pct": -5.96
+      },
+      "cash": {
+        "central": 11879.121,
+        "low": 10869.4049,
+        "high": 12982.6349,
+        "benchmark": 11985.0,
+        "direction": "ribasso",
+        "momentum20_pct": -2.5,
+        "momentum60_pct": -17.37
+      },
+      "eur": {
+        "central": 11271.582692855109,
+        "low": 10081.065572250045,
+        "high": 12603.276283855936,
+        "benchmark": 11309.804661696706,
+        "direction": "ribasso"
+      }
+    },
+    {
+      "horizon": "3 mesi",
+      "target": "2027-04-01",
+      "fx": {
+        "central": 1.0523,
+        "low": 1.0115,
+        "high": 1.0948,
+        "benchmark": 1.0597,
+        "direction": "ribasso",
+        "momentum20_pct": -2.84,
+        "momentum60_pct": -5.96
+      },
+      "cash": {
+        "central": 11866.3204,
+        "low": 10174.1019,
+        "high": 13839.999,
+        "benchmark": 11985.0,
+        "direction": "ribasso",
+        "momentum20_pct": -2.5,
+        "momentum60_pct": -17.37
+      },
+      "eur": {
+        "central": 11276.55649529602,
+        "low": 9293.114632809646,
+        "high": 13682.648541769648,
+        "benchmark": 11309.804661696706,
+        "direction": "ribasso"
+      }
+    },
+    {
+      "horizon": "6 mesi",
+      "target": "2027-07-01",
+      "fx": {
+        "central": 1.0509,
+        "low": 0.9937,
+        "high": 1.1114,
+        "benchmark": 1.0597,
+        "direction": "ribasso",
+        "momentum20_pct": -2.84,
+        "momentum60_pct": -5.96
+      },
+      "cash": {
+        "central": 11839.5362,
+        "low": 9524.3853,
+        "high": 14717.4451,
+        "benchmark": 11985.0,
+        "direction": "ribasso",
+        "momentum20_pct": -2.5,
+        "momentum60_pct": -17.37
+      },
+      "eur": {
+        "central": 11266.092111523458,
+        "low": 8569.71864315278,
+        "high": 14810.752842910335,
+        "benchmark": 11309.804661696706,
+        "direction": "ribasso"
+      }
+    }
+  ],
+  "monthly": [
+    {
+      "month": "2026-01",
+      "mean": 13088.880952380952,
+      "n": 21,
+      "partial": false
+    },
+    {
+      "month": "2026-02",
+      "mean": 12967.825,
+      "n": 20,
+      "partial": false
+    },
+    {
+      "month": "2026-03",
+      "mean": 12498.977272727272,
+      "n": 22,
+      "partial": false
+    },
+    {
+      "month": "2026-04",
+      "mean": 12891.375,
+      "n": 20,
+      "partial": false
+    },
+    {
+      "month": "2026-05",
+      "mean": 13507.131578947368,
+      "n": 19,
+      "partial": false
+    },
+    {
+      "month": "2026-06",
+      "mean": 13574.318181818182,
+      "n": 22,
+      "partial": false
+    },
+    {
+      "month": "2026-07",
+      "mean": 13525.173913043478,
+      "n": 23,
+      "partial": false
+    },
+    {
+      "month": "2026-08",
+      "mean": 14353.4,
+      "n": 20,
+      "partial": false
+    },
+    {
+      "month": "2026-09",
+      "mean": 14483.386363636364,
+      "n": 22,
+      "partial": false
+    },
+    {
+      "month": "2026-10",
+      "mean": 14532.477272727272,
+      "n": 22,
+      "partial": false
+    },
+    {
+      "month": "2026-11",
+      "mean": 13165.880952380952,
+      "n": 21,
+      "partial": false
+    },
+    {
+      "month": "2026-12",
+      "mean": 11986.775,
+      "n": 20,
+      "partial": false
+    }
+  ],
+  "alerts": [
+    "EUR/USD sotto 1,10"
+  ],
+  "model": "v1: media aritmetica di persistenza, trend 20/60 attenuato e mean reversion; rame anche curva 3M, se allineata. Range da volatilità logaritmica recente scalata per orizzonte (fattore illustrativo 1,5), non intervalli statistici. Macro e tassi consultabili separatamente: non usati nella formula, nessun peso inventato. Confidenza bassa; non ML; non consenso analisti.",
+  "sources": {
+    "fx": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+    "cash": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash",
+    "crosscheck": "https://www.ftmercati.com/en/quotazioni.html"
+  },
+  "signal": "SCAGLIONA",
+  "decision": "Proteggere ordini indispensabili e lead time; non rinviare fabbisogno critico. Separare esposizione USD, media LME mensile e offerta logistica. Stockout e CNY richiedono dati aziendali/fornitore; non stimati.",
+  "macro_limits": "Driver macro e benchmark: snapshot separato della stessa data, se disponibile. Non costituiscono input calibrati del modello; non usare l'assenza di aggiornamenti come assenza di rischio.",
+  "example": {
+    "date": "2026-12-30",
+    "invoice_eur": 188732.6601868453,
+    "copper_eur": 11309.804661696706,
+    "total_separate_exposures_eur": 200042.46484854203
+  },
+  "monthly_forecasts": [
+    {
+      "month": "2027-01",
+      "n_observed": 0,
+      "remaining_weekdays_assumed": 21,
+      "central": 11879.121,
+      "low": 10869.4049,
+      "high": 12982.6349
+    },
+    {
+      "month": "2027-02",
+      "n_observed": 0,
+      "remaining_weekdays_assumed": 20,
+      "central": 11879.121,
+      "low": 10869.4049,
+      "high": 12982.6349
+    }
+  ]
+}
